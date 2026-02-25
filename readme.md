@@ -21,8 +21,7 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,r,matlab,postgres" />
-  <img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,vue,redux,d3,git,postman,figma" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,postgres" />
 </p>
 
 <hr>
